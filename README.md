@@ -31,16 +31,6 @@ Plots are written to results/.
 
 Single phase, 1D, constant rock and fluid properties, no wells, no gravity, no capillary pressure. Educational version 1.0
 
-## Simulation Results
 
-### Base Case Pressure Distribution
-Pressure vs. distance at 1, 3, 6, and 10 days. Left boundary fixed at 15 MPa, right boundary sealed (no-flow).
-
-![Base Case Pressure Distribution](pressure_history_base_case.png)
-
-### Permeability Sensitivity
-Comparison of low permeability (~50 mD) vs high permeability (~200 mD) at the final simulation time.
-
-![Permeability Sensitivity](permeability_sensitivity.png)
 
 
